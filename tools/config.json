@@ -1,0 +1,33 @@
+{
+ "n": 4976,
+ "name": "Everyday Objects Organizer",
+ "function": "everyday objects organizer with cards, collections, records and shared responsibilities",
+ "palette": "#80ffdb",
+ "layout": "lamp",
+ "port": 49760,
+ "defaults": [
+  26.0,
+  6.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  19.5,
+  3.25,
+  18.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (everyday objects)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M38 30 h44 l-5 58 a8 8 0 0 1-8 7 H51 a8 8 0 0 1-8-7 Z M44 52 h32\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"72\" r=\"6\" fill=\"#80ffdb\"/></svg>"
+}
